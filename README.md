@@ -2,7 +2,7 @@
 
 This is the checklist I use when testing mobile apps. It follows the OWASP Mobile Application Security Verification Standard (MASVS v2), the Mobile Application Security Testing Guide (MASTG) and the OWASP Mobile Top 10 (2024).
 
-Most sections have shared checks first, then separate Android and iOS checks where the platforms differ. The backend API behind the app needs testing too. For that, use the API section of my [web application checklist](https://github.com/) alongside this one.
+Most sections have shared checks first, then separate Android and iOS checks where the platforms differ. The backend API behind the app needs testing too. For that, use the API section of my [web application checklist](https://github.com/Abdull-bello/web-application-security-checklist) alongside this one.
 
 > **Legal notice:** Only test apps you own or have written permission to test. Unauthorized testing is illegal in most countries.
 
